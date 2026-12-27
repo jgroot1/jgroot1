@@ -2,7 +2,7 @@
 
 - 🔭 I’m currently working on: [BlackJack](https://github.com/jgroot1/BlackJack)
 
-- 🚀 my goal is to learn: **The AI/ML part of bioinformatics**
+- 🚀 my goal is to learn the AI/Machine learning part of Bioinformatics
 
 
 <h3 align="left">Languages and Tools:</h3>
